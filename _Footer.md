@@ -1,1 +1,2 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftenor.com%2Fview%2Fgoofy-ahh-jigsaw-gif-27156749&psig=AOvVaw2k3yNtIpWMOsBSr-JOvh3G&ust=1731439219129000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCKC0rO7_1IkDFQAAAAAdAAAAABAE)
+
+![goofy-ahh-jigsaw](https://github.com/user-attachments/assets/0a7c45d6-4fab-4810-8618-2fa72d716d77)
